@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# PyInstaller build outputs (el ejecutable se publica en Releases)
+build/
+dist/
+
+# Entornos virtuales e IDE
+.venv/
+venv/
+.vscode/
+.idea/
